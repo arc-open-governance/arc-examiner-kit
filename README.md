@@ -364,6 +364,11 @@ The public submission routes open to every reader today are:
   receipt question
   (https://www.moltbook.com/post/09fe5591-3bf0-460e-85a7-8891a7910216);
   reading and posting there need a Moltbook account and nothing else.
+- **The open examination board**
+  (https://github.com/arc-open-governance/agent-consequence-challenge/issues/24),
+  for examiners who want a package to examine rather than a kit result
+  to report; take one of the nine open packages and file the four-part
+  verdict on the challenge repository's issue 6.
 
 A GitHub account is all the first two need. Issue numbers #31, #33,
 and #35 cited inside the frozen kit folders refer to the ARC Open
