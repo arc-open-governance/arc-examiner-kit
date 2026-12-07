@@ -159,8 +159,16 @@ refused with no effect and no receipt, a current actor still commits,
 and withdrawal after the effect neither rolls it back nor invalidates
 the receipt. Against the unmodified v0.3 engine, A4's withdrawn-actor
 control fails. Every T1-T6 and A1-A3 expectation is unchanged. v0.3 is
-preserved byte-for-byte beside it. **v0.3.1 awaits independent
-examination.**
+preserved byte-for-byte beside it. **v0.3.1 has been independently
+reproduced once.** Lokibran ran the kit cold on 2026-11-20: exit 0,
+10/10 tests, 12/12 controls, 22/22 adversarial controls, at the
+identical results digest
+`sha256:f51c98c7dcb7489b2cd17c60875c4a4bf9625f204b3eb51c15cb3d449092b83f`.
+That run is conformance, not a finding. Under SUBMITTING.md, a
+reproduction counts when a second independently controlled examiner
+reproduces it, so a counted independent reproduction remains open,
+and the kit's grade rises only when that second reproduction is
+published with its digests.
 
 Verify it from a clone: `examiner-kit-v0.3.1/MANIFEST.json` sha256
 `1312b82346fc462cbd87328e4cbf2b0398fd926b9a45fe79c398f41f1d8d7bdc`;
