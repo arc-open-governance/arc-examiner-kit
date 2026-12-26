@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "arc-demo-registry.v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "counts",
+    "entries"
+  ],
+  "properties": {
+    "schema": {
+      "const": "arc-demo-registry.v1"
+    },
+    "counts": {
+      "type": "object"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "file",
+          "status"
+        ],
+        "properties": {
+          "file": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "verified",
+              "rejected"
+            ]
+          },
+          "model_id": {},
+          "provider": {},
+          "organization_or_researcher": {},
+          "os_env": {},
+          "bundle_sha256": {},
+          "pass_matrix": {
+            "type": "object"
+          },
+          "properties_passed": {
+            "type": "integer"
+          },
+          "offline_verify_ok": {
+            "type": "boolean"
+          },
+          "problems": {
+            "type": "array"
+          }
+        }
+      }
+    }
+  },
+  "submission_filename_convention": "demonstrations/submissions/<org-or-researcher>-<model>-<YYYYMMDD>.json, lowercase, [a-z0-9-_.] only"
+}

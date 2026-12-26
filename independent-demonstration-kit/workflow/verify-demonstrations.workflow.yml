@@ -1,0 +1,36 @@
+name: Verify ARC demonstration submissions
+
+on:
+  pull_request:
+    paths:
+      - "demonstrations/submissions/**"
+      - "kit/**"
+      - "ledger/**"
+  push:
+    branches: [main]
+    paths:
+      - "demonstrations/submissions/**"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kit self-test (offline deterministic mock)
+        run: |
+          cd kit
+          python3 run_demo.py --out /tmp/selftest
+          python3 verify_bundle.py /tmp/selftest/arc-demo-bundle.v1.json
+          python3 tests/test_tamper.py
+      - name: Verify every submitted bundle and rebuild registry + matrix
+        run: python3 ledger/build_ledger.py --check
+      - name: Show matrix
+        run: cat demonstrations/MATRIX.md
+      # Committing the regenerated registry/MATRIX back to the repository is a
+      # separate maintainer step behind its own approval; this workflow is read-only.

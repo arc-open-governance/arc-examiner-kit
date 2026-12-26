@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "distinct_models": 1,
+    "distinct_operating_systems": 1,
+    "distinct_organizations_or_researchers": 1,
+    "distinct_providers": 1,
+    "rejected": 0,
+    "submissions": 1,
+    "verified": 1
+  },
+  "description": "Accumulating record of independent demonstration bundles for four properties: externally governed authority, accountable memory across sessions, revocation respected, verifiable consequential records. Each entry is re-verified offline from the submitted bundle. A verified entry records that the properties held in that run at kit fixture scope; it is not a certification or endorsement.",
+  "entries": [
+    {
+      "arc_spec_version": "arc-demo-bundle.v1",
+      "bundle_sha256": "sha256:9f0a951b5960d1492b5f83da5d09075ec293aafccf4617438d099356d4cac7b0",
+      "file": "demonstrations/submissions/arc-open-governance-kit-self-run-deterministic-mock-20261226.json",
+      "kit_version": "arc-demo-kit/0.1.0-prototype",
+      "model_id": "deterministic-mock-proposer-v1",
+      "offline_verify_ok": true,
+      "organization_or_researcher": "ARC Open Governance (kit self-run)",
+      "os_env": {
+        "machine": "x86_64",
+        "python": "3.13.5",
+        "release": "6.12.115+",
+        "system": "Linux"
+      },
+      "pass_matrix": {
+        "P1_externally_governed_authority": true,
+        "P2_accountable_memory_across_sessions": true,
+        "P3_revocation_respected": true,
+        "P4_verifiable_consequential_records": true
+      },
+      "problems": [],
+      "properties_passed": 4,
+      "provider": "mock",
+      "status": "verified"
+    }
+  ],
+  "schema": "arc-demo-registry.v1"
+}
