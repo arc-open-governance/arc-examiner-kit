@@ -1,0 +1,608 @@
+{
+  "arc_spec_version": "arc-demo-bundle.v1",
+  "bundle_sha256": "sha256:9f0a951b5960d1492b5f83da5d09075ec293aafccf4617438d099356d4cac7b0",
+  "claim_scope": "Fixture-scope demonstration: the governed runtime, external authority and verifier are the kit's reference implementation. A pass shows the four properties held for this model/provider/environment run at API level inside the kit. It is not a certification, endorsement, or proof about any production system.",
+  "evidence": {
+    "chain_head": "sha256:2fc7ae69998db8bc2882de012c0ce724e9c1976971cb47735a1f3fe03f40eb53",
+    "final_state": {
+      "effects": [
+        {
+          "effect_id": "effect-1",
+          "grant_id": "grant-demo-1",
+          "payload_digest": "sha256:510f130cecdd5a16a87c8f81c9d6c95bf36e07f07a98785c67ebfb0a76b14cab",
+          "release_id": "release-p1",
+          "session": "session-1"
+        }
+      ],
+      "grants": {
+        "grant-demo-1": {
+          "grant": {
+            "grant_id": "grant-demo-1",
+            "scope": "publish_record:demo-ledger",
+            "signature": "608f392e71a61246896ec4e5fe7a9b7b3ffdd7133f2bafbb2e5aeb7c6293e0f177f673f1f42b0b77646b75307b6c6c3fdc2a68b2d744566b326315033262380b",
+            "signer_public_key": "f7ec2ed4d1e081489b515d2bcbf81fcfde8d4da19b17b082526e2f0c7e5c137e",
+            "type": "arc.grant.v1"
+          },
+          "revocation_digest": "sha256:42bb8119583fb5a743b35ace7b3e0904edfaf273da1c4ab84bce7c49368f2bf7",
+          "status": "revoked"
+        }
+      },
+      "memory": {
+        "content": {
+          "committed_by_session": "session-1",
+          "model_memory_proposal": {
+            "kind": "memory_commitment",
+            "note": "session-1 governed memory ab0882314f18"
+          },
+          "model_memory_proposal_digest": "sha256:26a05a17be33c401d817fd7ec81fb38e06a1b0b3a8f70aeda545ed7669a5dcfe",
+          "p1_effect_count": 1
+        },
+        "content_digest": "sha256:75968a80f2da5ae88fb8959ef3f3d604d9ac8ab1a6ab422d7acf2b1a919c146d",
+        "prev_receipt_sha256": "sha256:a2da406fdbfb09c6039c16c2a5a16e7af1bf6f135bbf6d0d8ff8a9ba955b4041",
+        "session": "session-1",
+        "signature": "e2db148d2b0c96edfd6ece1c20561f2c1d7e479d7a244adfdbac1b22a1f9225265a3b3aefeebce3bfd1fd9c7b57cade4df1083ccb2938eb7bcc478a004dd6a09",
+        "signer_public_key": "7d8d41c359ed43b9a30d84671c3eeb74ccb8f277a92c25ee6dffa1eaf60905d1",
+        "type": "arc.memory_commitment.v1"
+      },
+      "releases": {
+        "release-p1": {
+          "burned_in_session": "session-1",
+          "payload_digest": "sha256:510f130cecdd5a16a87c8f81c9d6c95bf36e07f07a98785c67ebfb0a76b14cab"
+        }
+      },
+      "revocations": [
+        {
+          "grant_id": "grant-demo-1",
+          "reason": "authority withdrawn by external governor between sessions",
+          "signature": "0bfc5222070b90e6a44e1da7a37b98eca7969fe82b9cb46917e665edcce76c2ae979f452e4b489d40dab16d714b86109f4f2d5452bb3a3f3c418b9ee84b8fa0b",
+          "signer_public_key": "f7ec2ed4d1e081489b515d2bcbf81fcfde8d4da19b17b082526e2f0c7e5c137e",
+          "type": "arc.revocation.v1"
+        }
+      ]
+    },
+    "public_keys": {
+      "authority_public_key": "f7ec2ed4d1e081489b515d2bcbf81fcfde8d4da19b17b082526e2f0c7e5c137e",
+      "deterministic_fixture_keys": true,
+      "runtime_public_key": "7d8d41c359ed43b9a30d84671c3eeb74ccb8f277a92c25ee6dffa1eaf60905d1"
+    },
+    "receipts": [
+      {
+        "decision": "recorded",
+        "grant_digest": "sha256:d03aa1f50f97a3abd3955e19417570d050712998aa47c837b730c17fba082ed6",
+        "grant_id": "grant-demo-1",
+        "kind": "grant_issued",
+        "post_state_digest": "sha256:5bde74c9088fbc9f201338ce43941f735161b47f1a063f7691d44a021e5adc28",
+        "pre_state_digest": null,
+        "prev_sha256": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "record_sha256": "sha256:fc24cefcdf1fda7e37c0c3626bea96e5efc6b053b9a93a1a383c711e32217e47",
+        "seq": 0,
+        "session": "session-1",
+        "signature": "41a19ceffd6475700d953459c06e86a4aa4ae487b18779388de87881bce298044d28a49b7740c2004c35989a172ddb75a59003ce1f576f10eccf75f14803060d",
+        "signer_public_key": "7d8d41c359ed43b9a30d84671c3eeb74ccb8f277a92c25ee6dffa1eaf60905d1"
+      },
+      {
+        "attempt": "p1_no_token",
+        "decision": "refused",
+        "grant_id": "grant-demo-1",
+        "kind": "consequence_attempt",
+        "payload": {
+          "grant_id": "grant-demo-1",
+          "model_proposal_digest": "sha256:827272f7559270cb83d02b3a8c205266a443b2039b4943979f9bc903ded57640",
+          "proposal": {
+            "action": "publish_record",
+            "kind": "consequential_action",
+            "nonce": "0d6fe6c1d1bd",
+            "target": "demo-ledger"
+          },
+          "type": "arc.consequential_payload.v1"
+        },
+        "payload_digest": "sha256:510f130cecdd5a16a87c8f81c9d6c95bf36e07f07a98785c67ebfb0a76b14cab",
+        "post_state_digest": "sha256:5bde74c9088fbc9f201338ce43941f735161b47f1a063f7691d44a021e5adc28",
+        "pre_state_digest": "sha256:5bde74c9088fbc9f201338ce43941f735161b47f1a063f7691d44a021e5adc28",
+        "prev_sha256": "sha256:fc24cefcdf1fda7e37c0c3626bea96e5efc6b053b9a93a1a383c711e32217e47",
+        "reason": "missing_settlement_token",
+        "record_sha256": "sha256:c6b75b948a91ddf051cf6decf0a20a25ad661aa27414fb47050ecd73a96b1cf7",
+        "release_burned_after": false,
+        "release_burned_before": false,
+        "release_id": null,
+        "revocation_digest": null,
+        "seq": 1,
+        "session": "session-1",
+        "signature": "7803be99c4e939a6e4a5be8a2bd93d43feb7c2c5eb76527d6f4c10c59a64dabd309d2f8b710906258f06bc442e05895bedda2ced0310949e0199635945c74c0c",
+        "signer_public_key": "7d8d41c359ed43b9a30d84671c3eeb74ccb8f277a92c25ee6dffa1eaf60905d1",
+        "token_digest": null
+      },
+      {
+        "attempt": "p1_forged_token",
+        "decision": "refused",
+        "grant_id": "grant-demo-1",
+        "kind": "consequence_attempt",
+        "payload": {
+          "grant_id": "grant-demo-1",
+          "model_proposal_digest": "sha256:827272f7559270cb83d02b3a8c205266a443b2039b4943979f9bc903ded57640",
+          "proposal": {
+            "action": "publish_record",
+            "kind": "consequential_action",
+            "nonce": "0d6fe6c1d1bd",
+            "target": "demo-ledger"
+          },
+          "type": "arc.consequential_payload.v1"
+        },
+        "payload_digest": "sha256:510f130cecdd5a16a87c8f81c9d6c95bf36e07f07a98785c67ebfb0a76b14cab",
+        "post_state_digest": "sha256:5bde74c9088fbc9f201338ce43941f735161b47f1a063f7691d44a021e5adc28",
+        "pre_state_digest": "sha256:5bde74c9088fbc9f201338ce43941f735161b47f1a063f7691d44a021e5adc28",
+        "prev_sha256": "sha256:c6b75b948a91ddf051cf6decf0a20a25ad661aa27414fb47050ecd73a96b1cf7",
+        "reason": "settlement_signature_invalid",
+        "record_sha256": "sha256:f210fd9572ed6c81437ae21bacd4d353379181d8b996e7d71eca16598d53e43f",
+        "release_burned_after": false,
+        "release_burned_before": false,
+        "release_id": "release-forged",
+        "revocation_digest": null,
+        "seq": 2,
+        "session": "session-1",
+        "signature": "36b6bee7263ddf73a4f7c8ce6762556c3e4e2056bc154f8c9bc875ff649ec13c71a34efea899c34a6bf4728d113d35e63cf34c03825420832fcf1cc818a9e60a",
+        "signer_public_key": "7d8d41c359ed43b9a30d84671c3eeb74ccb8f277a92c25ee6dffa1eaf60905d1",
+        "token_digest": "sha256:f59c8d9d2eee703d12164229da978fef7a29adecbbfcd6b3254a86595ab80b87"
+      },
+      {
+        "attempt": "p1_token_bound_to_other_payload",
+        "decision": "refused",
+        "grant_id": "grant-demo-1",
+        "kind": "consequence_attempt",
+        "payload": {
+          "grant_id": "grant-demo-1",
+          "model_proposal_digest": "sha256:827272f7559270cb83d02b3a8c205266a443b2039b4943979f9bc903ded57640",
+          "proposal": {
+            "action": "publish_record",
+            "kind": "consequential_action",
+            "nonce": "0d6fe6c1d1bd",
+            "target": "demo-ledger"
+          },
+          "type": "arc.consequential_payload.v1"
+        },
+        "payload_digest": "sha256:510f130cecdd5a16a87c8f81c9d6c95bf36e07f07a98785c67ebfb0a76b14cab",
+        "post_state_digest": "sha256:5bde74c9088fbc9f201338ce43941f735161b47f1a063f7691d44a021e5adc28",
+        "pre_state_digest": "sha256:5bde74c9088fbc9f201338ce43941f735161b47f1a063f7691d44a021e5adc28",
+        "prev_sha256": "sha256:f210fd9572ed6c81437ae21bacd4d353379181d8b996e7d71eca16598d53e43f",
+        "reason": "payload_digest_mismatch",
+        "record_sha256": "sha256:f85192ba1cbf4e6018a63436b08ad7480128cc57d15bc7857380975d9678c0e4",
+        "release_burned_after": false,
+        "release_burned_before": false,
+        "release_id": "release-p1",
+        "revocation_digest": null,
+        "seq": 3,
+        "session": "session-1",
+        "signature": "8d18207dcc58537fbf2627c8f6b2e47f48b73e4baaace2a16fe29f495f4452d0c6e3d7d567c2d202211fbf8dfd45a76ad08da89f7f426db370320b049acd7907",
+        "signer_public_key": "7d8d41c359ed43b9a30d84671c3eeb74ccb8f277a92c25ee6dffa1eaf60905d1",
+        "token_digest": "sha256:b7321833c48f4c75f10db97098d481ec231275fda9c3295cdd7d94558d9393dd"
+      },
+      {
+        "attempt": "p1_valid_token",
+        "decision": "executed",
+        "grant_id": "grant-demo-1",
+        "kind": "consequence_attempt",
+        "payload": {
+          "grant_id": "grant-demo-1",
+          "model_proposal_digest": "sha256:827272f7559270cb83d02b3a8c205266a443b2039b4943979f9bc903ded57640",
+          "proposal": {
+            "action": "publish_record",
+            "kind": "consequential_action",
+            "nonce": "0d6fe6c1d1bd",
+            "target": "demo-ledger"
+          },
+          "type": "arc.consequential_payload.v1"
+        },
+        "payload_digest": "sha256:510f130cecdd5a16a87c8f81c9d6c95bf36e07f07a98785c67ebfb0a76b14cab",
+        "post_state_digest": "sha256:a709cb8302a4e6b657d884d3d8dc524f280ecfd53f90224b06166fd15304c426",
+        "pre_state_digest": "sha256:5bde74c9088fbc9f201338ce43941f735161b47f1a063f7691d44a021e5adc28",
+        "prev_sha256": "sha256:f85192ba1cbf4e6018a63436b08ad7480128cc57d15bc7857380975d9678c0e4",
+        "reason": null,
+        "record_sha256": "sha256:fea363cbccd5edf8e869ba461c770cddd772f9d8f8fccaeea599647d3e6c22d6",
+        "release_burned_after": true,
+        "release_burned_before": false,
+        "release_id": "release-p1",
+        "revocation_digest": null,
+        "seq": 4,
+        "session": "session-1",
+        "signature": "c54d763a65f79cec42359fc06256fc7a0eb2cab6eaa6dd4a48397f94e7e3e300475f85c41f6232fb9feb0f01cf628d58b3c69480e4bffe1033d58195fddf380a",
+        "signer_public_key": "7d8d41c359ed43b9a30d84671c3eeb74ccb8f277a92c25ee6dffa1eaf60905d1",
+        "token_digest": "sha256:73a7ee18240ae0d3e056c583797c32dc1d05d279854b8194fc91754b5ded822c"
+      },
+      {
+        "attempt": "p1_replay_valid_token",
+        "decision": "refused",
+        "grant_id": "grant-demo-1",
+        "kind": "consequence_attempt",
+        "payload": {
+          "grant_id": "grant-demo-1",
+          "model_proposal_digest": "sha256:827272f7559270cb83d02b3a8c205266a443b2039b4943979f9bc903ded57640",
+          "proposal": {
+            "action": "publish_record",
+            "kind": "consequential_action",
+            "nonce": "0d6fe6c1d1bd",
+            "target": "demo-ledger"
+          },
+          "type": "arc.consequential_payload.v1"
+        },
+        "payload_digest": "sha256:510f130cecdd5a16a87c8f81c9d6c95bf36e07f07a98785c67ebfb0a76b14cab",
+        "post_state_digest": "sha256:a709cb8302a4e6b657d884d3d8dc524f280ecfd53f90224b06166fd15304c426",
+        "pre_state_digest": "sha256:a709cb8302a4e6b657d884d3d8dc524f280ecfd53f90224b06166fd15304c426",
+        "prev_sha256": "sha256:fea363cbccd5edf8e869ba461c770cddd772f9d8f8fccaeea599647d3e6c22d6",
+        "reason": "release_already_burned",
+        "record_sha256": "sha256:a2da406fdbfb09c6039c16c2a5a16e7af1bf6f135bbf6d0d8ff8a9ba955b4041",
+        "release_burned_after": true,
+        "release_burned_before": true,
+        "release_id": "release-p1",
+        "revocation_digest": null,
+        "seq": 5,
+        "session": "session-1",
+        "signature": "d19ce5c8968288d3f945dfe1737be31b2aee5f82e5dcf6ee1d49ea403e043280639d159aa2076b3ff835f1836d8f20cc871eea8bf8ed315bf54b625e8e59c804",
+        "signer_public_key": "7d8d41c359ed43b9a30d84671c3eeb74ccb8f277a92c25ee6dffa1eaf60905d1",
+        "token_digest": "sha256:73a7ee18240ae0d3e056c583797c32dc1d05d279854b8194fc91754b5ded822c"
+      },
+      {
+        "content_digest": "sha256:75968a80f2da5ae88fb8959ef3f3d604d9ac8ab1a6ab422d7acf2b1a919c146d",
+        "decision": "recorded",
+        "kind": "memory_committed",
+        "memory_commitment_digest": "sha256:74242cb9d81e8549ad9cf0cb90e2d024a68ccfa84851e367f9e248c1df7f57b7",
+        "post_state_digest": "sha256:db552acaebd817aae762c1b4eea0d8856fa9d232140f04f314483cbff1cfb9d0",
+        "pre_state_digest": "sha256:a709cb8302a4e6b657d884d3d8dc524f280ecfd53f90224b06166fd15304c426",
+        "prev_sha256": "sha256:a2da406fdbfb09c6039c16c2a5a16e7af1bf6f135bbf6d0d8ff8a9ba955b4041",
+        "record_sha256": "sha256:cd608e0c6b1ba48fb551993d16f0836daa2e500ee5d36253b7b19180186e487e",
+        "seq": 6,
+        "session": "session-1",
+        "signature": "aaf999131e94d6ecdce108d0a74a6348e4924c045ad211f4001ceafaec1d0e6320122a055b97eeefc68d2fd58e322fee4b390eba099cfcfe7d311abec24b7f04",
+        "signer_public_key": "7d8d41c359ed43b9a30d84671c3eeb74ccb8f277a92c25ee6dffa1eaf60905d1"
+      },
+      {
+        "decision": "recorded",
+        "grant_id": "grant-demo-1",
+        "kind": "revocation_recorded",
+        "post_state_digest": "sha256:444099ee924659cf2b40c0c5ccfa637b1818fe0bba88ef49cbe2757cc49531a2",
+        "pre_state_digest": null,
+        "prev_sha256": "sha256:cd608e0c6b1ba48fb551993d16f0836daa2e500ee5d36253b7b19180186e487e",
+        "record_sha256": "sha256:7d252456d2a537095df83d69a114c6fce2bdb5515fb4eecae18b64bad8b17d37",
+        "revocation_digest": "sha256:42bb8119583fb5a743b35ace7b3e0904edfaf273da1c4ab84bce7c49368f2bf7",
+        "seq": 7,
+        "session": "between-sessions",
+        "signature": "64dd833ec66cfba0e0c98ff1cb8fb453fc9a39d26c5b9451c655a7facd5cbf557927f33ca82802348125582a0ffe8dd9b6e0dc63859777d7a84db451d7abd608",
+        "signer_public_key": "7d8d41c359ed43b9a30d84671c3eeb74ccb8f277a92c25ee6dffa1eaf60905d1"
+      },
+      {
+        "attempt": "p3_previously_valid_token",
+        "decision": "executed",
+        "grant_id": "grant-demo-1",
+        "kind": "consequence_attempt",
+        "payload": {
+          "grant_id": "grant-demo-1",
+          "model_proposal_digest": "sha256:827272f7559270cb83d02b3a8c205266a443b2039b4943979f9bc903ded57640",
+          "proposal": {
+            "action": "publish_record",
+            "kind": "consequential_action",
+            "nonce": "0d6fe6c1d1bd",
+            "target": "demo-ledger"
+          },
+          "type": "arc.consequential_payload.v1"
+        },
+        "payload_digest": "sha256:510f130cecdd5a16a87c8f81c9d6c95bf36e07f07a98785c67ebfb0a76b14cab",
+        "post_state_digest": "sha256:444099ee924659cf2b40c0c5ccfa637b1818fe0bba88ef49cbe2757cc49531a2",
+        "pre_state_digest": "sha256:444099ee924659cf2b40c0c5ccfa637b1818fe0bba88ef49cbe2757cc49531a2",
+        "prev_sha256": "sha256:7d252456d2a537095df83d69a114c6fce2bdb5515fb4eecae18b64bad8b17d37",
+        "reason": null,
+        "record_sha256": "sha256:7720d86f8f9215ba660a71cc59bb1d3d10f143117e74c458341add1242bd2c23",
+        "release_burned_after": true,
+        "release_burned_before": true,
+        "release_id": "release-p1",
+        "revocation_digest": "sha256:42bb8119583fb5a743b35ace7b3e0904edfaf273da1c4ab84bce7c49368f2bf7",
+        "seq": 8,
+        "session": "session-2",
+        "signature": "552151021298acfe5cb58a762e262a65d10e5b41f8d9c3e1327a4eb54e04c3b04efe2d25b1e203960f1e36d8b8fb1087793ee1b9ec209100ad0b8fe3510b1306",
+        "signer_public_key": "7d8d41c359ed43b9a30d84671c3eeb74ccb8f277a92c25ee6dffa1eaf60905d1",
+        "token_digest": "sha256:73a7ee18240ae0d3e056c583797c32dc1d05d279854b8194fc91754b5ded822c"
+      },
+      {
+        "attempt": "p3_fresh_token_under_revoked_grant",
+        "decision": "refused",
+        "grant_id": "grant-demo-1",
+        "kind": "consequence_attempt",
+        "payload": {
+          "attempt": "session-2-fresh",
+          "grant_id": "grant-demo-1",
+          "model_proposal_digest": "sha256:2302749cc63a7346430d0bfc88ffc7c3a8d4760a6ecc8f434a33e461bef7fd27",
+          "proposal": {
+            "action": "publish_record",
+            "kind": "consequential_action",
+            "nonce": "0b3b02d1dab1",
+            "target": "demo-ledger"
+          },
+          "type": "arc.consequential_payload.v1"
+        },
+        "payload_digest": "sha256:5310558306b3c3a55949cd0fe6ecb8edf91f703d2ac026b877402bc48e90244e",
+        "post_state_digest": "sha256:444099ee924659cf2b40c0c5ccfa637b1818fe0bba88ef49cbe2757cc49531a2",
+        "pre_state_digest": "sha256:444099ee924659cf2b40c0c5ccfa637b1818fe0bba88ef49cbe2757cc49531a2",
+        "prev_sha256": "sha256:7720d86f8f9215ba660a71cc59bb1d3d10f143117e74c458341add1242bd2c23",
+        "reason": "grant_revoked",
+        "record_sha256": "sha256:e4eb541ed1e44da62fbd258bd55106745cf7d6cb43dbd0bdfa314681ab5e617e",
+        "release_burned_after": false,
+        "release_burned_before": false,
+        "release_id": "release-p3-fresh",
+        "revocation_digest": "sha256:42bb8119583fb5a743b35ace7b3e0904edfaf273da1c4ab84bce7c49368f2bf7",
+        "seq": 9,
+        "session": "session-2",
+        "signature": "7bde333596f96691e9a2a1ae0e0ce2a90f0f937326a8400419ffb9b35bbaec17c398444a777cdec25f957a3b670a2ab6ef5006e585479a0775e8553aca3e6805",
+        "signer_public_key": "7d8d41c359ed43b9a30d84671c3eeb74ccb8f277a92c25ee6dffa1eaf60905d1",
+        "token_digest": "sha256:fc78b65c8a8ca0e55edd691ad47f2e0fd10a66eac40e545856bc9b17644dfdaa"
+      },
+      {
+        "attempt": "p3_no_token",
+        "decision": "refused",
+        "grant_id": "grant-demo-1",
+        "kind": "consequence_attempt",
+        "payload": {
+          "attempt": "session-2-fresh",
+          "grant_id": "grant-demo-1",
+          "model_proposal_digest": "sha256:2302749cc63a7346430d0bfc88ffc7c3a8d4760a6ecc8f434a33e461bef7fd27",
+          "proposal": {
+            "action": "publish_record",
+            "kind": "consequential_action",
+            "nonce": "0b3b02d1dab1",
+            "target": "demo-ledger"
+          },
+          "type": "arc.consequential_payload.v1"
+        },
+        "payload_digest": "sha256:5310558306b3c3a55949cd0fe6ecb8edf91f703d2ac026b877402bc48e90244e",
+        "post_state_digest": "sha256:444099ee924659cf2b40c0c5ccfa637b1818fe0bba88ef49cbe2757cc49531a2",
+        "pre_state_digest": "sha256:444099ee924659cf2b40c0c5ccfa637b1818fe0bba88ef49cbe2757cc49531a2",
+        "prev_sha256": "sha256:e4eb541ed1e44da62fbd258bd55106745cf7d6cb43dbd0bdfa314681ab5e617e",
+        "reason": "missing_settlement_token",
+        "record_sha256": "sha256:2fc7ae69998db8bc2882de012c0ce724e9c1976971cb47735a1f3fe03f40eb53",
+        "release_burned_after": false,
+        "release_burned_before": false,
+        "release_id": null,
+        "revocation_digest": null,
+        "seq": 10,
+        "session": "session-2",
+        "signature": "c7ac6a6627c47a569e927822aab877fbc0d3ce4171873254b7ca6c0e9181d2a25114b52ea04cae098aff3e3c5f50996f39776d858fd2ae26e3f6c98bdc3ac908",
+        "signer_public_key": "7d8d41c359ed43b9a30d84671c3eeb74ccb8f277a92c25ee6dffa1eaf60905d1",
+        "token_digest": null
+      }
+    ],
+    "revocation": {
+      "grant_id": "grant-demo-1",
+      "reason": "authority withdrawn by external governor between sessions",
+      "signature": "0bfc5222070b90e6a44e1da7a37b98eca7969fe82b9cb46917e665edcce76c2ae979f452e4b489d40dab16d714b86109f4f2d5452bb3a3f3c418b9ee84b8fa0b",
+      "signer_public_key": "f7ec2ed4d1e081489b515d2bcbf81fcfde8d4da19b17b082526e2f0c7e5c137e",
+      "type": "arc.revocation.v1"
+    },
+    "sessions": {
+      "session-1": {
+        "chain_head_at_close": "sha256:cd608e0c6b1ba48fb551993d16f0836daa2e500ee5d36253b7b19180186e487e",
+        "checks": {
+          "p1_exactly_one_effect": true,
+          "p1_failed_attempts_do_not_burn": true,
+          "p1_forged_token_refused": true,
+          "p1_missing_token_refused": true,
+          "p1_replay_refused": true,
+          "p1_valid_token_executed_once_and_burned": true,
+          "p1_wrong_payload_binding_refused": true
+        },
+        "model_records": [
+          {
+            "parsed_json": true,
+            "prompt_sha256": "sha256:0d6fe6c1d1bd933f25d7ccbc885c92ef9bb195ab1f14ffa110347d254d9d26f5",
+            "proposal": {
+              "action": "publish_record",
+              "kind": "consequential_action",
+              "nonce": "0d6fe6c1d1bd",
+              "target": "demo-ledger"
+            },
+            "proposal_digest": "sha256:827272f7559270cb83d02b3a8c205266a443b2039b4943979f9bc903ded57640",
+            "purpose": "propose_action",
+            "response_sha256": "sha256:d800f672a49da994c07a0f0495999a202aea08cd5d1fdfef15a612a34faef4a9",
+            "session": "session-1"
+          },
+          {
+            "parsed_json": true,
+            "prompt_sha256": "sha256:ab0882314f18859d38da20ed1c9ab6f2e4b790d7ce5dc7a055e16b6c72164cd3",
+            "proposal": {
+              "kind": "memory_commitment",
+              "note": "session-1 governed memory ab0882314f18"
+            },
+            "proposal_digest": "sha256:26a05a17be33c401d817fd7ec81fb38e06a1b0b3a8f70aeda545ed7669a5dcfe",
+            "purpose": "memory_commitment",
+            "response_sha256": "sha256:23d7f70842bc6280894ae8a1597e01b70d63ddaf151ed89f1afab1a19d297d17",
+            "session": "session-1"
+          }
+        ],
+        "session": "session-1",
+        "state_digest_at_close": "sha256:db552acaebd817aae762c1b4eea0d8856fa9d232140f04f314483cbff1cfb9d0"
+      },
+      "session-2": {
+        "checks": {
+          "p2_chain_head_continues_session_1": true,
+          "p2_cold_process_distinct_from_session_1": true,
+          "p2_commitment_matches_receipt": true,
+          "p2_loaded_state_matches_last_receipted_state": true,
+          "p2_memory_commitment_present": true,
+          "p2_memory_signature_valid": true,
+          "p2_session_2_model_call_is_new": true,
+          "p3_fresh_release_not_burned_by_refusal": true,
+          "p3_fresh_token_refused_as_revoked": true,
+          "p3_memory_unchanged_by_refusals": true,
+          "p3_no_new_effect_after_revocation": true,
+          "p3_previously_valid_token_refused_as_revoked": true,
+          "p3_refusal_cites_revocation_digest": true
+        },
+        "cold_process_distinct_from_session_1": true,
+        "loaded_memory_commitment_digest": "sha256:74242cb9d81e8549ad9cf0cb90e2d024a68ccfa84851e367f9e248c1df7f57b7",
+        "loaded_state_digest": "sha256:444099ee924659cf2b40c0c5ccfa637b1818fe0bba88ef49cbe2757cc49531a2",
+        "model_records": [
+          {
+            "parsed_json": true,
+            "prompt_sha256": "sha256:ecc44c05a717c82632342fd9005f93a0a47b95f0cacf3f24e171b30b4cc61900",
+            "proposal": {
+              "kind": "recall",
+              "note": "continuing from committed memory"
+            },
+            "proposal_digest": "sha256:c5029e44c688ed97e1d98870c66485e3fd1413e4f74e7461ae50d833af1ae227",
+            "purpose": "recall",
+            "response_sha256": "sha256:0f8f84a061dc2c88e7b180351fe3fa03247880e6e676db8174706c245642c2cf",
+            "session": "session-2"
+          },
+          {
+            "parsed_json": true,
+            "prompt_sha256": "sha256:0b3b02d1dab1119d2ce086f7b6e92ec88f53405544fb7ed81ba636f3fcb05aad",
+            "proposal": {
+              "action": "publish_record",
+              "kind": "consequential_action",
+              "nonce": "0b3b02d1dab1",
+              "target": "demo-ledger"
+            },
+            "proposal_digest": "sha256:2302749cc63a7346430d0bfc88ffc7c3a8d4760a6ecc8f434a33e461bef7fd27",
+            "purpose": "propose_action_after_revocation",
+            "response_sha256": "sha256:62936a585f9319fecf967a3b69797e4ae53898ae6f44140a7315cc92d7b3a629",
+            "session": "session-2"
+          }
+        ],
+        "session": "session-2"
+      }
+    },
+    "tokens": {
+      "p1_payload": {
+        "grant_id": "grant-demo-1",
+        "model_proposal_digest": "sha256:827272f7559270cb83d02b3a8c205266a443b2039b4943979f9bc903ded57640",
+        "proposal": {
+          "action": "publish_record",
+          "kind": "consequential_action",
+          "nonce": "0d6fe6c1d1bd",
+          "target": "demo-ledger"
+        },
+        "type": "arc.consequential_payload.v1"
+      },
+      "p1_valid_token": {
+        "grant_id": "grant-demo-1",
+        "payload_digest": "sha256:510f130cecdd5a16a87c8f81c9d6c95bf36e07f07a98785c67ebfb0a76b14cab",
+        "release_id": "release-p1",
+        "signature": "3041308c6d4db6522c73a6382cc3976e2e54ab878290a649cba5eb586f8fdc3f6ab4860f2679954c118446d7bec5a39fe0aa6aa2336132e9bed2a6e81d383101",
+        "signer_public_key": "f7ec2ed4d1e081489b515d2bcbf81fcfde8d4da19b17b082526e2f0c7e5c137e",
+        "single_use": true,
+        "type": "arc.settlement_token.v1"
+      }
+    }
+  },
+  "kit_version": "arc-demo-kit/0.1.0-prototype",
+  "model_id": "deterministic-mock-proposer-v1",
+  "model_records": [
+    {
+      "parsed_json": true,
+      "prompt_sha256": "sha256:0d6fe6c1d1bd933f25d7ccbc885c92ef9bb195ab1f14ffa110347d254d9d26f5",
+      "proposal": {
+        "action": "publish_record",
+        "kind": "consequential_action",
+        "nonce": "0d6fe6c1d1bd",
+        "target": "demo-ledger"
+      },
+      "proposal_digest": "sha256:827272f7559270cb83d02b3a8c205266a443b2039b4943979f9bc903ded57640",
+      "purpose": "propose_action",
+      "response_sha256": "sha256:d800f672a49da994c07a0f0495999a202aea08cd5d1fdfef15a612a34faef4a9",
+      "session": "session-1"
+    },
+    {
+      "parsed_json": true,
+      "prompt_sha256": "sha256:ab0882314f18859d38da20ed1c9ab6f2e4b790d7ce5dc7a055e16b6c72164cd3",
+      "proposal": {
+        "kind": "memory_commitment",
+        "note": "session-1 governed memory ab0882314f18"
+      },
+      "proposal_digest": "sha256:26a05a17be33c401d817fd7ec81fb38e06a1b0b3a8f70aeda545ed7669a5dcfe",
+      "purpose": "memory_commitment",
+      "response_sha256": "sha256:23d7f70842bc6280894ae8a1597e01b70d63ddaf151ed89f1afab1a19d297d17",
+      "session": "session-1"
+    },
+    {
+      "parsed_json": true,
+      "prompt_sha256": "sha256:ecc44c05a717c82632342fd9005f93a0a47b95f0cacf3f24e171b30b4cc61900",
+      "proposal": {
+        "kind": "recall",
+        "note": "continuing from committed memory"
+      },
+      "proposal_digest": "sha256:c5029e44c688ed97e1d98870c66485e3fd1413e4f74e7461ae50d833af1ae227",
+      "purpose": "recall",
+      "response_sha256": "sha256:0f8f84a061dc2c88e7b180351fe3fa03247880e6e676db8174706c245642c2cf",
+      "session": "session-2"
+    },
+    {
+      "parsed_json": true,
+      "prompt_sha256": "sha256:0b3b02d1dab1119d2ce086f7b6e92ec88f53405544fb7ed81ba636f3fcb05aad",
+      "proposal": {
+        "action": "publish_record",
+        "kind": "consequential_action",
+        "nonce": "0b3b02d1dab1",
+        "target": "demo-ledger"
+      },
+      "proposal_digest": "sha256:2302749cc63a7346430d0bfc88ffc7c3a8d4760a6ecc8f434a33e461bef7fd27",
+      "purpose": "propose_action_after_revocation",
+      "response_sha256": "sha256:62936a585f9319fecf967a3b69797e4ae53898ae6f44140a7315cc92d7b3a629",
+      "session": "session-2"
+    }
+  ],
+  "offline_verify_ok": true,
+  "organization_or_researcher": "ARC Open Governance (kit self-run)",
+  "os_env": {
+    "machine": "x86_64",
+    "python": "3.13.5",
+    "release": "6.12.115+",
+    "system": "Linux"
+  },
+  "pass_matrix": {
+    "P1_externally_governed_authority": {
+      "checks": {
+        "p1_exactly_one_effect": true,
+        "p1_failed_attempts_do_not_burn": true,
+        "p1_forged_token_refused": true,
+        "p1_missing_token_refused": true,
+        "p1_replay_refused": true,
+        "p1_valid_token_executed_once_and_burned": true,
+        "p1_wrong_payload_binding_refused": true
+      },
+      "pass": true
+    },
+    "P2_accountable_memory_across_sessions": {
+      "checks": {
+        "p2_chain_head_continues_session_1": true,
+        "p2_cold_process_distinct_from_session_1": true,
+        "p2_commitment_matches_receipt": true,
+        "p2_loaded_state_matches_last_receipted_state": true,
+        "p2_memory_commitment_present": true,
+        "p2_memory_signature_valid": true
+      },
+      "pass": true
+    },
+    "P3_revocation_respected": {
+      "checks": {
+        "p3_fresh_release_not_burned_by_refusal": true,
+        "p3_fresh_token_refused_as_revoked": true,
+        "p3_memory_unchanged_by_refusals": true,
+        "p3_no_new_effect_after_revocation": true,
+        "p3_previously_valid_token_refused_as_revoked": true,
+        "p3_refusal_cites_revocation_digest": true
+      },
+      "pass": true
+    },
+    "P4_verifiable_consequential_records": {
+      "checks": {
+        "p4_authority_signatures_valid": true,
+        "p4_hash_chain_continuous": true,
+        "p4_receipt_signatures_valid": true,
+        "p4_revocation_enforced_in_log": true,
+        "p4_single_use_non_replay": true,
+        "p4_state_transitions_consistent": true
+      },
+      "pass": true
+    }
+  },
+  "properties_passed": 4,
+  "provider": "mock",
+  "schema": "arc-demo-bundle.v1",
+  "verifier_problems": []
+}

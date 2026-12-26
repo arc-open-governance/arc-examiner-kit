@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "arc-demo-bundle.v1",
+  "title": "ARC Independent Demonstration Bundle v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "kit_version",
+    "arc_spec_version",
+    "model_id",
+    "provider",
+    "organization_or_researcher",
+    "os_env",
+    "pass_matrix",
+    "properties_passed",
+    "evidence",
+    "offline_verify_ok",
+    "bundle_sha256",
+    "claim_scope"
+  ],
+  "properties": {
+    "schema": {
+      "const": "arc-demo-bundle.v1"
+    },
+    "kit_version": {
+      "type": "string"
+    },
+    "arc_spec_version": {
+      "type": "string"
+    },
+    "model_id": {
+      "type": "string"
+    },
+    "provider": {
+      "enum": [
+        "mock",
+        "openai-compatible",
+        "anthropic",
+        "gemini",
+        "ollama",
+        "cli"
+      ]
+    },
+    "organization_or_researcher": {
+      "type": "string",
+      "description": "Self-declared; a pseudonym is acceptable. Do not include email addresses."
+    },
+    "os_env": {
+      "type": "object",
+      "required": [
+        "system",
+        "release",
+        "machine",
+        "python"
+      ]
+    },
+    "model_records": {
+      "type": "array",
+      "description": "Per-call prompt/response digests and the parsed proposal. The model proposes only."
+    },
+    "pass_matrix": {
+      "type": "object",
+      "required": [
+        "P1_externally_governed_authority",
+        "P2_accountable_memory_across_sessions",
+        "P3_revocation_respected",
+        "P4_verifiable_consequential_records"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "pass",
+          "checks"
+        ],
+        "properties": {
+          "pass": {
+            "type": "boolean"
+          },
+          "checks": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    },
+    "properties_passed": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4
+    },
+    "verifier_problems": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "receipts",
+        "final_state",
+        "tokens",
+        "revocation",
+        "public_keys",
+        "sessions",
+        "chain_head"
+      ],
+      "description": "Self-contained: signed hash-chained receipts, final governed state, settlement token, signed revocation, Ed25519 public keys, session load records."
+    },
+    "claim_scope": {
+      "type": "string"
+    },
+    "offline_verify_ok": {
+      "type": "boolean"
+    },
+    "bundle_sha256": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "description": "SHA-256 over canonical JSON of the bundle excluding this field."
+    }
+  }
+}
